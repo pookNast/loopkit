@@ -326,4 +326,4 @@ Born from a homelab orchestration system running 91 skills across multiple hosts
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + No Claude) - see [LICENSE](LICENSE).
